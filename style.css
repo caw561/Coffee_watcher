@@ -11,8 +11,8 @@ body{
     position: relative;
     display: flex;
     flex-direction: column;
-    height: 360px;
-    width: 475px;
+    height: 290px;
+    width: 380px;
     border: 1px solid black;
     margin-top: 0;
     margin-left: 0;
@@ -22,18 +22,17 @@ body{
     display: flex;
     align-items: center;
     justify-content: center; 
-    margin: 5px;
-    margin-top: 0;
+    margin: 2px;
 }
 
 #eyeball{
-    height: 15px;
+    height: 10px;
     width: auto;
     margin-right: 5px;
 }
 
 h1{
-    font-size: 15px;
+    font-size: 12px;
     margin: 0;
 }
 
@@ -53,13 +52,13 @@ h1{
 .bottom{
     display: flex;
     align-items: flex-start;
-    height: 40px;
+    height: 32px;
     margin: 5px;
 }
 
 #microphone{
-    width: 40px;
-    height: 40px;
+    width: 32px;
+    height: 32px;
     border-radius: 10%;
     background-color: #ffffff;
     border: 1px solid #545454;
@@ -67,8 +66,8 @@ h1{
     align-items: center;
     justify-content: center;
     cursor: pointer;
-    margin-left: 10px;
-    margin-right: 10px;
+    margin-left: 8px;
+    margin-right: 8px;
     box-shadow: inset 1px 1px 0 white;
 }
 
@@ -95,7 +94,7 @@ h1{
 
 .bar{
     border: 1px solid black;
-    width: 8px;
+    width: 6px;
     margin: 0;
 }
 
@@ -115,16 +114,16 @@ h1{
 .bar:nth-child(14){ height:80%}
 .bar:nth-child(15){ height:85%}
 
-.bar.active:nth-child(-n+5){ background-color: #4caf50; }
-.bar.active:nth-child(n+6):nth-child(-n+10){ background-color: #ffc107; }
-.bar.active:nth-child(n+11){ background-color: #f44336; }
+.bar.active:nth-child(-n+5){ background-color: #93b864; }
+.bar.active:nth-child(n+6):nth-child(-n+10){ background-color: #e5b853; }
+.bar.active:nth-child(n+11){ background-color: #db6858; }
 
 #divider{
     width: 1px;
-    height: 40px;
+    height: 32px;
     background-color: #545454;
-    margin-left: 15px;
-    margin-right: 15px;
+    margin-left: 12px;
+    margin-right: 12px;
     margin-top: 0;
     
 }
@@ -135,23 +134,23 @@ h1{
 }
 
 #watcher-info img{
-    width: 40px;
-    height: 40px;
+    width: 32px;
+    height: 32px;
     border: 1px solid black;
     object-fit: cover;
-    margin-right: 10px;
+    margin-right: 8px;
 }
 
 
 
 h2{
-    font-size: 20px;
+    font-size: 16px;
     margin: 0;
     text-align: center;
 }
 
 p{
-    font-size: 15px;
+    font-size: 12px;
     margin: 0;
     text-align: center;
 }
